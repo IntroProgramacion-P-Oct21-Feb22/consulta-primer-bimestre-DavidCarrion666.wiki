@@ -2,7 +2,6 @@ Nombre: David Carrión Acosta
 
 Trabajo realizado con Pablo Costa Torres
 
-// Documento en formato PDF con imágenes file:///C:/Users/Usuario/OneDrive/Escritorio/Consulta%20Python%20con%20imagenes.pdf
 
 
 Consulta de Python
