@@ -1,6 +1,10 @@
+
+***
 Nombre: David Carrión Acosta
 
 Trabajo realizado con Pablo Costa Torres
+
+// Trabajo con imagenes https://docdro.id/pPaYZo6
 
 
 
